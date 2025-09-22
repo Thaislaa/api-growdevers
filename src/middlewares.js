@@ -1,3 +1,5 @@
+import { growdevers } from "./dados.js";
+
 export const middlewaresHello = (req, res, next) => {
     console.log("Hello!!");
     next();
@@ -76,7 +78,7 @@ export const verificaIdExistente = (req, res, next) => {
     if (!growdever) {
         return res.status(404).send({
             ok: false,
-            mensagem: `Nenhum growdever encontrado com o id ${id}.`
+            mensagem: `Nenhum growdever encontrado.`
         });
     }
 
