@@ -96,7 +96,7 @@ app.post("/growdevers", [middlewaresHello, middlewaresLogBody, verificaCamposVal
         // Saída
         res.status(201).send({
             ok: true,
-            mensagem: "Growdev Criado com Sucesso!",
+            mensagem: "Growdever Criado com Sucesso!",
             novoGrowdev
         });
     } catch (error) {
@@ -151,7 +151,7 @@ app.patch("/growdevers/:id", [middlewaresHello, verificaIdExistente], (req, res)
         // Saída
         res.status(200).send({
             ok: true,
-            mensagem: "Matrícula do Growdev Atualizado com Sucesso!",
+            mensagem: "Matrícula do Growdever Atualizado com Sucesso!",
             growdever
         });
     } catch (error) {
